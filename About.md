@@ -21,8 +21,8 @@ Platform: Qt for Symbian S60 (note that the code can also be compiled and run on
 * Datum projection support for proj4 types: stereo, latlon, utm, tmerc
 * Compass options dialog
 * Clock options dialog
-### Todo before 2nd alpha:
 
+### Todo before 2nd alpha:
 * Edit/Save Routes
 * Gpx import
 * Altitude options

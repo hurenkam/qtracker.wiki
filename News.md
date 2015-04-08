@@ -1,5 +1,5 @@
 ## April 8th 2015
-Since switching from Symbian to Android, I've kind of lost my interest in this project, since for Android there is a good commercial app available that does all i want, namely ViewRanger.
+Since switching from a Symbian phone to an Android phone, I've kind of lost my interest in this project, since for Android there is a good commercial app available that does all i want, namely ViewRanger.
 Nevertheless, since google seems to be closing it's hosting service, I thought it wise to move this code to github, where it now resides.
 I do still need to manually move some content & screenshots, which will happen in the course of the following months. At least the trunk code is now available, as well as the old wiki content (albeit not in a presentable format just yet)
 

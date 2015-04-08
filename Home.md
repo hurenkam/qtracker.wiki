@@ -1,5 +1,10 @@
 # News:
 
+## April 8th 2015
+Since switching from Symbian to Android, I've kind of lost my interest in this project, since for Android there is a good commercial app available that does all i want, namely ViewRanger.
+Nevertheless, since google seems to be closing it's hosting service, I thought it wise to move this code to github, where it now resides.
+I do still need to manually move some content & screenshots, which will happen in the course of the following months. At least the trunk code is now available, as well as the old wiki content (albeit not in a presentable format just yet)
+
 ## June 14th 2012
 It's been a while without much news, i guess there are just so many apps for android that more or less do what i intended to do with qtracker that i don't have much need to pursue this anymore.
 Still i've been looking to update this code, cause i really like the gauges, and i would like to have the multiple datum support back which was in the original qtracker.

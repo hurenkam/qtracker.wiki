@@ -1,5 +1,3 @@
-# News:
-
 ## April 8th 2015
 Since switching from Symbian to Android, I've kind of lost my interest in this project, since for Android there is a good commercial app available that does all i want, namely ViewRanger.
 Nevertheless, since google seems to be closing it's hosting service, I thought it wise to move this code to github, where it now resides.

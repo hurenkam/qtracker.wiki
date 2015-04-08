@@ -2,7 +2,7 @@ Software aimed at helping hikers & geocachers to determine their position, and r
 
 Platform: Qt for Symbian S60 (note that the code can also be compiled and run on non-s60 platforms, but not all functionality is available then, e.g. GPS/Sensors/Messaging).
 
-## Works:
+### Works:
 
 Show position on map
 Show wgs84 coordinates on map
@@ -21,7 +21,7 @@ UTM datum support
 Datum projection support for proj4 types: stereo, latlon, utm, tmerc
 Compass options dialog
 Clock options dialog
-## Todo before 2nd alpha:
+### Todo before 2nd alpha:
 
 Edit/Save Routes
 Gpx import
